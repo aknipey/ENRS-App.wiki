@@ -13,7 +13,7 @@
 
 **18/2** - Developed a mostly working scraper. The repo is here: https://github.com/aknipey/ESDAT_Scraper. Very frustrating to code as this is the first time doing asynchronous coding. Still probably have some edge cases to work out, but very pleased as this was developed maybe 4 times faster than I thought it would be. (6 h 20m)
 
-**19/2** - Wrote 24000 lines of constants with the help of the scraper. (7 h 0m)
+**19/2** - Wrote 24000 lines of constants with the help of the scraper. Now all the data has been input. (7 h 0m)
 
 
 
