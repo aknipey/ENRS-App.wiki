@@ -1,4 +1,18 @@
-# Total Hours: 6h 30m
+# Total Hours: 21h 30m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
+
+
+**2/2** - Created a better layout, and allocated a space for the standard selection. Added an app bar, and a button for tool information. Further research into how the standards work, and found a page on ESDAT that shows the standards. (3 h 10 m)
+![Screenshot 2024-02-19 112119](https://github.com/aknipey/ENRS-App/assets/134905175/06c0b222-634e-4d74-a0f3-967aea4b25d9)
+
+**14/2** - Day 1 of copying out the standards into constant files. About 24 different chemicals took me 30 minutes, and also have to be careful as not to make a mistake. Very slow. There are 97 different standards that this tool will need to have, with an average of about 70 chemicals. That's going to be about 141 **HOURS** of very tedious copying out data into constants. There has to be a better way to do this, I might look into a scraper to see if i can cut down the unnecessary $3807 of tedious copying. (2 h)
+
+**17/2** - I've just began to build a JS web scraper to scrape https://online.esdat.net/EnvironmentalStandards. I don't know how legal this is, but the information is publically available and website scraping is generally protected by law if its not behind a paywall. Also there is a risk of anti-scraping measures being used on the website that may prevent the data being collected. I've decided to use a powerful JS library to scrape instead of python as I am more familiar with the syntax. (3 h 30m)
+
+**18/2** - Developed a mostly working scraper. The repo is here: https://github.com/aknipey/ESDAT_Scraper. Very frustrating to code as this is the first time doing asynchronous coding. Still probably have some edge cases to work out, but very pleased as this was developed maybe 4 times faster than I thought it would be. (6 h 20m)
+
+
+
+
