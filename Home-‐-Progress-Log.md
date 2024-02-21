@@ -1,4 +1,4 @@
-# Total Hours: 28h 30m
+# Total Hours: 32h 50m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
@@ -14,6 +14,9 @@
 **18/2** - Developed a mostly working scraper. The repo is here: https://github.com/aknipey/ESDAT_Scraper. Very frustrating to code as this is the first time doing asynchronous coding. Still probably have some edge cases to work out, but very pleased as this was developed maybe 4 times faster than I thought it would be. (6 h 20m)
 
 **19/2** - Wrote 24000 lines of constants with the help of the scraper. Now all the data has been input. (7 h 0m)
+
+**21/2** - Made an accordian dropdown tool, and a system to reference the standard such that they can be selected. (4h 20m)
+![Screenshot 2024-02-21 235008](https://github.com/aknipey/ENRS-App/assets/134905175/19cea776-b7e4-44b0-b77e-f8f26669e7d6)
 
 
 
