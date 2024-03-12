@@ -1,4 +1,4 @@
-# Total Hours: 36h 0m
+# Total Hours: 39h 50m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
@@ -20,5 +20,8 @@
 
 **11/3** - Implemented the logic for the comparison. Still need to have downloadable results. (3h 10m)
 ![Screenshot 2024-03-11 234831](https://github.com/aknipey/ENRS-App/assets/134905175/fadee375-5763-4d8f-9c68-62055d0e2b38)
+
+**12/3** - Working build. Downloadable XLSX file with formatting!. (3h 50m)
+![Screenshot 2024-03-13 014110](https://github.com/aknipey/ENRS-App/assets/134905175/2afc4242-4198-4e38-ae00-56f2971359f7)
 
 
