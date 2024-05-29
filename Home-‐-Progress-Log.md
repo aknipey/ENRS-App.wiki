@@ -1,4 +1,4 @@
-# Total Hours: 58h 20m
+# Total Hours: 61h 50m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
@@ -37,3 +37,7 @@
 
 **28/5** - Big chat with Rohan outlining the future plans for tables. Added an expand / collapse all button. Re-ordered criteria. Added new criteria. Added a better quick-select method that makes individual tables. (4h 30m)
 ![Screenshot 2024-05-29 004715](https://github.com/aknipey/ENRS-App/assets/134905175/f1384006-4e30-4791-8027-8df81f540000)
+
+**29/5** - Added all new quick selects. Added quick select screening for Sample types eg soil or marine water. Came up with a list of aesthetic improvements, and a process for procedurally generating tables. (3h 30m)
+
+![Screenshot 2024-05-30 001333](https://github.com/aknipey/ENRS-App/assets/134905175/20d95c03-9bc6-404d-9355-fb5f38904380)
