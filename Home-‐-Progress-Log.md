@@ -42,4 +42,4 @@
 
 ![Screenshot 2024-05-30 001333](https://github.com/aknipey/ENRS-App/assets/134905175/20d95c03-9bc6-404d-9355-fb5f38904380)
 
-**1/6** - Simplified process down to one button and set out the worksheets.
+**1/6** - Simplified process down to one button and set out the worksheets. (2h 0m)
