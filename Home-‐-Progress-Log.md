@@ -1,4 +1,4 @@
-# Total Hours: 69h 30m
+# Total Hours: 71h 40m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
@@ -47,4 +47,4 @@
 **2/6** - Began procedurally generating the table. Can reliable generate the top headings. Added a 18000 line map to get from chemCode to chemName quickly. (5h 40m)
 ![Screenshot 2024-06-02 233712](https://github.com/aknipey/ENRS-App/assets/134905175/151e4f32-43fe-4375-92ac-f40a2e83151a)
 
-
+**3/6** - Overhauled how the colours and names are stored so that the table can be created more easily. Very slow process. (2h 10m)
