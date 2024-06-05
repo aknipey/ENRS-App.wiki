@@ -1,4 +1,4 @@
-# Total Hours: 75h 40m
+# Total Hours: 85h 50m
 
 **29/1** - First day of coding. Made this repo, created a react app, made a file drop of tool for Chem and Sample files, made a download file tool to get the resulting csv. Did lots of research into how the app should be laid out such that it is easy to use and actually works. Decided to make the entire app in the frontend, substituting speed of operation for speed of development. Beginning to understand the process. Found information of the format of the input data on the ESDAT website. (6h 30m)
 ![Screenshot 2024-01-30 015709](https://github.com/aknipey/ENRS-App/assets/134905175/42a27ebb-1148-485d-9a25-536ea95d10d6)
@@ -52,3 +52,9 @@
 **4/6** - Began the table generation of the standards. Also had small structural tweaks. (4h 0m)
 
 ![Screenshot 2024-06-05 013936](https://github.com/aknipey/ENRS-App/assets/134905175/4877c97a-0dcc-46f3-8e4b-b4b8b3431ad5)
+
+**5/6** - Completed the generation of the standards. Also able to generate the LORs and the Headings for the data. Still need to figure out how to do the data, will need a phone call with Rohan. Added new standards. Added a safety check for inputting the incorrect file. Changed the way that EC is done in the samples. (7h 10m)
+
+![Screenshot 2024-06-05 234209](https://github.com/aknipey/ENRS-App/assets/134905175/ff6ce7ac-172d-486d-878e-c569db68c6a4)
+![Screenshot 2024-06-05 234144](https://github.com/aknipey/ENRS-App/assets/134905175/5656c5b7-67c1-43c4-a26a-44290e4db60b)
+![Screenshot 2024-06-05 202012](https://github.com/aknipey/ENRS-App/assets/134905175/cc651063-7886-4e41-855d-4d18e433502b)
